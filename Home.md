@@ -12,7 +12,7 @@ If we want to help you open an issue as soon as you find a bug, do your own fork
 
 ## I can use it for a paid app?
 You can, Piller is totally free.
-We appreciate even a small donation if your paid app, we used to develop our leisure time.
+We appreciate even a small donation if your paid app, We used our free time to develop it.
 
 ## What do you have to do
 
