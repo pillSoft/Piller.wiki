@@ -16,7 +16,7 @@ We appreciate even a small donation if your paid app, we used to develop our lei
 
 ## What do you have to do
 
-1. Fork the project
+1. [Fork the project](https://github.com/pillSoft/Piller/wiki/Fork-the-project)
 1. Clone with Android Studio
 1. Change package name
 1. Decleare Theme
