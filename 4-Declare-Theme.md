@@ -1,6 +1,7 @@
 # How Declare themes in Piller
 Piller use xml to declare themes and provide some tags that you must use
 <br>
+Go to /assets/Themes.xml
 
 ### Available Tags
 * Name : Declare the theme name 
