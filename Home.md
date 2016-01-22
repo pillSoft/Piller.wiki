@@ -19,9 +19,9 @@ We appreciate even a small donation if your paid app, We used our free time to d
 1. [Fork the project](https://github.com/pillSoft/Piller/wiki/Fork-the-project)
 1. Clone with Android Studio
 1. Change package name
-1. Decleare Theme
-1. Decleare Advise
-1. Decleare Changelogs 
+1. Declare Theme
+1. Declare Advise
+1. Declare Changelogs 
 1. Change Strings
 1. Enable or disable Cm Rro section
 1. Add your image
