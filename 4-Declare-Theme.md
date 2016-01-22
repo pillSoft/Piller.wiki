@@ -14,15 +14,15 @@ Piller use xml to declare themes and provide some tags that you must use
 
 ### Example
 
-`<Theme>`
-	`<Name>Lin Purple</Name>`
-	`<Package>me.giuliofagioli.linPurple</Package>`
-	`<Type>Cm</Type>`
-	`<Color>#673AB7</Color>`
-	`<DarkColor>#4527A0</DarkColor>`
-	`<AccentColor>#9C27B0</AccentColor>`
-	`<HighlightedColor>#673AB7</HighlightedColor>`
-	`<Motto>Simply,Clean and Awesome! Teal!</Motto>`
+`<Theme>`<br>
+	`<Name>Lin Purple</Name>`<br>
+	`<Package>me.giuliofagioli.linPurple</Package>`<br>
+	`<Type>Cm</Type>`<br>
+	`<Color>#673AB7</Color>`<br>
+	`<DarkColor>#4527A0</DarkColor>`<br>
+	`<AccentColor>#9C27B0</AccentColor>`<br>
+	`<HighlightedColor>#673AB7</HighlightedColor>`<br>
+	`<Motto>Simply,Clean and Awesome! Teal!</Motto>`<br>
 `</Theme>`
 
 ### Remember 
